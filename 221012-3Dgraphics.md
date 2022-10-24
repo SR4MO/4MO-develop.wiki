@@ -1,5 +1,5 @@
 ```python
-Welcome to the 4MO-develop wiki!
+
 from OpenGL.GL import *
 from OpenGL.GLU import *
 
