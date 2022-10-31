@@ -1,4 +1,4 @@
-'''python
+```python
 print("최사랑 21120067")
 # 카톡 친구 자동 삽입하기
 # 이름과 횟수를 입력하면 자동으로 위치를 찾아 삽입하는 프로그램
@@ -59,5 +59,5 @@ while True:
         pre_node = kakao_node.get_node(pos) #두번째 노드로 옮겨서 계속 비교~
     kakao_node.add_node(pos, name, count) # 빠져 나오면 현재 pos값에 추가해서 출력.. (제일 큰 값이라면 while문을 돌지 않고 0값에 추가)
     kakao_node.print_all()
-'''
+```
 
